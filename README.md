@@ -3,7 +3,7 @@
 Welcome to the official support and documentation page for **[PrPrFish]** on the Unity Asset Store.
 
 ## About
-Independent game asset creator providing 2D graphics, UI elements, and development resources for Unity projects.
+Independent Unity developer creating practical editor tools, workflow utilities, and productivity extensions to streamline game development. Feel free to reach out if you have any questions, feedback, or feature requests!
 
 ## Support & Contact
 If you have any questions, bug reports, or feedback regarding our assets, please reach out through one of the following channels:
