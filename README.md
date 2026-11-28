@@ -8,7 +8,7 @@ Independent Unity developer creating practical editor tools, workflow utilities,
 ## Support & Contact
 If you have any questions, bug reports, or feedback regarding our assets, please reach out through one of the following channels:
 
-- **Email:** [daniel585456ccc@gmail.com]
+- **Email:** [daniel981403@gmail.com]
 - **GitHub Issues:** Feel free to open an issue in this repository for technical support or feature requests.
 
 We aim to respond to all inquiries within 2–3 business days.
